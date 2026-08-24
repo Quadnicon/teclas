@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Prático de Teclas de Atalho</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+            --key-bg: #e2e8f0;
+            --border: #e2e8f0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 24px 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            max-width: 600px;
+            margin-bottom: 32px;
+        }
+
+        h1 {
+            color: var(--primary);
+            margin-bottom: 8px;
+            font-size: 2rem;
+        }
+
+        header p {
+            color: #64748b;
+            margin: 0;
+            font-size: 1.1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 24px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            margin-bottom: 16px;
+            font-size: 1.25rem;
+            color: var(--primary);
+            border-bottom: 2px solid #eff6ff;
+            padding-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px 8px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        th {
+            color: #64748b;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        kbd {
+            background-color: var(--key-bg);
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            box-shadow: 0 2px 0 #cbd5e1;
+            padding: 3px 8px;
+            font-family: inherit;
+            font-weight: bold;
+            font-size: 0.9em;
+            color: #0f172a;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Teclas de Atalho Essenciais</h1>
+        <p>Aprenda a realizar tarefas no computador de forma rápida e simples.</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="card">
+            <h2>Ações Básicas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 45%;">Atalho</th>
+                        <th>Para que serve</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><kbd>Ctrl</kbd> + <kbd>C</kbd></td>
+                        <td>Copiar o texto ou arquivo selecionado</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>Ctrl</kbd> + <kbd>V</kbd></td>
+                        <td>Colar o item que foi copiado</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>Ctrl</kbd> + <kbd>X</kbd></td>
+                        <td>Recortar (remove do local e copia)</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>Ctrl</kbd> + <kbd>Z</kbd></td>
+                        <td>Desfazer a última ação realizada</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>Ctrl</kbd> + <kbd>A</kbd></td>
+                        <td>Selecionar tudo na tela ou documento</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>Ctrl</kbd> + <kbd>S</kbd></td>
+                        <td>Salvar o arquivo atual</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>Navegação no Sistema</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 45%;">Atalho</th>
+                        <th>Para que serve</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><kbd>Alt</kbd> + <kbd>Tab</kbd></td>
+                        <td>Alternar entre janelas abertas</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>Win</kbd> + <kbd>D</kbd></td>
+                        <td>Mostrar ou esconder a Área de Trabalho</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>Ctrl</kbd> + <kbd>F</kbd></td>
+                        <td>Buscar uma palavra na página ou arquivo</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>Ctrl</kbd> + <kbd>P</kbd></td>
+                        <td>Imprimir o documento ou página</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>Navegador de Internet</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 45%;">Atalho</th>
+                        <th>Para que serve</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><kbd>Ctrl</kbd> + <kbd>T</kbd></td>
+                        <td>Abrir uma nova aba</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>Ctrl</kbd> + <kbd>W</kbd></td>
+                        <td>Fechar a aba atual</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd></td>
+                        <td>Reabrir a última aba que foi fechada</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>F5</kbd></td>
+                        <td>Atualizar a página da internet</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+</body>
+</html>
